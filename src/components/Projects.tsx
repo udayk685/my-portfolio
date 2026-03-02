@@ -26,8 +26,8 @@ const projects: Project[] = [
     tags: ["Next.js", "Node.js", "MongoDB", "Stripe", "Tailwind CSS"],
     image: "",
     gradient: "from-indigo-500 via-purple-500 to-pink-500",
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "/projects/ecommerce",
+    githubUrl: "https://github.com/udayk685/my-portfolio",
     category: "fullstack",
   },
   {
